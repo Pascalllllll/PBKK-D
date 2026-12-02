@@ -70,14 +70,14 @@
 </details>
 
 <details>
-<summary>Week 12</summary>
+<summary>Week 12 - Melengkapi Toko Online ShopEase: Pengaturan Toko, Buku Alamat, dan Riwayat Pesanan</summary>
 
 [Week 12](./Week-12/README.md)
 
 </details>
 
 <details>
-<summary>Week 13</summary>
+<summary>Week 13 - Pengenalan Laravel: Hello World, Route, Controller, dan View</summary>
 
 [Week 13](./Week-13/README.md)
 

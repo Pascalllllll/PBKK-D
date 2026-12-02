@@ -624,18 +624,6 @@ Indikator kekuatan sandi hanya petunjuk di browser. Aturan yang menentukan tetap
 | Uji ubah role untuk Andi gagal login dengan "Terlalu banyak percobaan" | Uji pembatas sebelumnya sudah menghabiskan ember Andi, dan semua request `curl` berasal dari IP yang sama | Bukan bug, pembatasnya bekerja. Di antara skenario, cache dikosongkan dengan `php spark cache:clear` |
 | Pesan "Bidang Role harus salah satu dari: customer,gudang,admin." | Pesan bawaan `in_list` | Pesan khusus "Role tidak dikenal." di `$validationMessages` |
 
-## Pembagian Tugas
-
-Tugas ini dikerjakan secara individu:
-
-| Anggota | Area | Pekerjaan |
-| :-- | :-- | :-- |
-| Hosea (5025241177) | Database | Migration lanjutan (`aktif`, `versi_sesi`, `login_terakhir`, `token_ingat`, `log_masuk`), akun beku di seeder |
-| Hosea (5025241177) | Model dan library | Aturan sandi, hash otomatis, hash pengganti, library `Autentikasi`, token "Ingat saya", pembatas |
-| Hosea (5025241177) | Filter dan routing | `IdentitasFilter` global, `AuthFilter` dengan tujuan per role, route akun dan pengguna |
-| Hosea (5025241177) | Controller dan view | `Auth`, `Akun`, `Panel\Pengguna`, halaman akun, panel pengguna, riwayat masuk |
-| Hosea (5025241177) | Pengujian dan dokumentasi | Skenario `curl`, screenshot, laporan |
-
 ## Alur Data
 
 Pelanggan yang sudah login membuka `/panel/pengguna`:

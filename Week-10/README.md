@@ -666,19 +666,6 @@ return view('pesanan/detail', [
 
 Format yang dipakai berulang ada di `app_helper.php`, misalnya `rupiah()`, `tanggal()` (format Indonesia: 10 Nov 2026, 19.26), `badge_status()`, dan `menu_aktif()` untuk menandai menu yang sedang dibuka.
 
-## Pembagian Tugas
-
-Tugas ini dikerjakan secara individu:
-
-| Anggota | Area | Pekerjaan |
-| :-- | :-- | :-- |
-| Hosea (5025241177) | Lingkungan | Dockerfile, `run.sh`, konfigurasi `.env`, penyesuaian UID untuk partisi NTFS |
-| Hosea (5025241177) | Database | Desain 9 tabel, migration, seeder dengan data pesanan 7 hari |
-| Hosea (5025241177) | Routing dan filter | Route group per role, named route, `AuthFilter`, `GuestFilter`, halaman 403/404 |
-| Hosea (5025241177) | Controller dan model | Katalog, keranjang, checkout, `AlurPesanan`, pembayaran, pengiriman, CRUD, laporan |
-| Hosea (5025241177) | View | Layout toko dan panel, partial, komponen, CSS |
-| Hosea (5025241177) | Pengujian dan dokumentasi | Skenario `curl`, screenshot, laporan |
-
 ## Alur Data
 
 Contoh lengkap: Budi membeli 1 Keyboard Mekanikal TKL (Rp459.000) dan 2 Mouse Wireless Silent (Rp129.000).

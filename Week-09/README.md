@@ -671,17 +671,6 @@ public const ALUR = [
 ![Detail pesanan admin, dropdown hanya berisi status berikutnya yang sah](./img/toko-17-detail-pesanan.png)
 *Detail pesanan admin, dropdown hanya berisi status berikutnya yang sah.*
 
-## Pembagian Tugas
-
-Tugas ini dikerjakan secara individu:
-
-| Anggota | Area | Pekerjaan |
-| :-- | :-- | :-- |
-| Hosea (5025241177) | Lingkungan | Dockerfile, `run.sh`, instalasi CI4 lewat Composer, konfigurasi `.env` |
-| Hosea (5025241177) | SIAKAD | Desain database dan migration, autentikasi dan filter role, CRUD master data, upload foto, KRS/KHS, input nilai, pengujian |
-| Hosea (5025241177) | Toko Online | Desain database, katalog, keranjang, checkout, riwayat pesanan, panel admin, upload gambar produk, pengujian |
-| Hosea (5025241177) | Dokumentasi | Screenshot hasil dan penulisan laporan |
-
 ## Alur Data
 
 Contoh alur data saat mahasiswa mengambil matakuliah di halaman KRS:

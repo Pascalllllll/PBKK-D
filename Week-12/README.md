@@ -447,18 +447,6 @@ Di bawah 992 px, sidebar panel berubah menjadi bar atas dengan tombol menu. Daft
 | Riwayat pesanan contoh semuanya bertanggal hari ini | `catat()` memakai waktu saat seeder dijalankan | Seeder menyesuaikan `created_at` riwayat dengan waktu pesanan, unggah bukti, verifikasi, dan pengiriman |
 | Filter "Hanya aktif" di daftar produk admin ikut menyembunyikan produk di kategori nonaktif | Filter admin dan katalog sama-sama memakai kunci `aktif` | Panel memakai kunci `status` (hanya `produk.aktif`), katalog tetap memakai `aktif` |
 
-## Pembagian Tugas
-
-Tugas ini dikerjakan secara individu:
-
-| Anggota | Area | Pekerjaan |
-| :-- | :-- | :-- |
-| Hosea (5025241177) | Database | Migration lanjutan, seeder pengaturan, alamat utama, produk unggulan, waktu riwayat |
-| Hosea (5025241177) | Model dan library | `PengaturanModel`, `PesananRiwayatModel`, alamat utama, deteksi harga, riwayat di `AlurPesanan` |
-| Hosea (5025241177) | Controller dan route | `Alamat`, `Panel\Pengaturan`, status kategori, antrean gudang |
-| Hosea (5025241177) | View | Buku alamat, pengaturan, linimasa riwayat, carousel, menu panel di HP |
-| Hosea (5025241177) | Pengujian dan dokumentasi | Skenario `curl`, screenshot desktop dan mobile, laporan |
-
 ## Alur Data
 
 Admin menaikkan harga mouse saat mouse ada di keranjang Budi:
