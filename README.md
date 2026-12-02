@@ -84,7 +84,7 @@
 </details>
 
 <details>
-<summary>Week 14</summary>
+<summary>Week 14 - Ticketin: Aplikasi Pemesanan dan Pengelolaan Tiket dengan CodeIgniter 4</summary>
 
 [Week 14](./Week-14/README.md)
 
